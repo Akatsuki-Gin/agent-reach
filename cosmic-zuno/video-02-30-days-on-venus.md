@@ -13,7 +13,9 @@
 5. You're Stuck on Venus for 30 Days. Here's How You Die
 
 ## 3 thumbnail concepts
-1. **"127 MIN RECORD"**. A battered Soviet-style lander glowing red-hot on orange rock under a yellow sky. **Recommended:** the title says "30 days" and the thumbnail says the best-ever lasted 127 minutes, so the two together create the tension.
+1. **"30 DAYS. 465°C."** (approved). A tiny astronaut standing on cracked orange rock, under a glowing yellow-orange sky, with heat shimmer. Put "30 DAYS." on the first line and "465°C." larger and in red on the second.
+   - Note: NASA's average figure is 464°C (737 K), and the script says 464. 465°C is the value NASA's Venus test chamber runs at, so it's defensible. For a perfect match with the script, use 464°C.
+1b. **"127 MIN RECORD"** (earlier recommendation). A battered Soviet-style lander glowing red-hot on orange rock.
 2. **"464°C"**. An astronaut helmet with the visor melting and dripping, against a blank yellow-orange background.
 3. **"DON'T FALL"**. A small balloon habitat floating above thick yellow clouds, with one dark crack in the balloon.
 
@@ -27,17 +29,17 @@ TEMP      464°C
 PRESSURE  92 atm
 ```
 - **Surface section:** the numbers stay fixed.
-- **Cloud section:** ALTITUDE reads 52 km, TEMP about 30 to 75°C, and PRESSURE about 0.5 to 1 atm.
+- **Cloud section:** ALTITUDE reads 50 km, TEMP about 75°C, and PRESSURE about 1 atm. These are NASA HAVOC's design figures for 50 km.
 - **Fall sequence:** ALTITUDE counts down while TEMP and PRESSURE climb, and the panel turns red.
 
 | Time | DAY | ALTITUDE | TEMP | PRESSURE |
 |---|---|---|---|---|
 | 0:00 | 0 | 0 km | 464°C | 92 atm |
-| 3:10 | 1 | 52 km | ~50°C | ~0.7 atm |
-| 5:00 | 3 | 52 km | ~50°C | ~0.7 atm |
-| 6:40 | 7 | 52 km | ~50°C | ~0.7 atm |
-| 8:20 | 15 | 52 → 0 km | → 464°C | → 92 atm |
-| 10:20 | 30 | 52 km | ~50°C | ~0.7 atm |
+| 3:10 | 1 | 50 km | ~75°C | ~1 atm |
+| 5:00 | 3 | 50 km | ~75°C | ~1 atm |
+| 6:40 | 7 | 50 km | ~75°C | ~1 atm |
+| 8:20 | 15 | 50 → 0 km | → 464°C | → 92 atm |
+| 10:20 | 30 | 50 km | ~75°C | ~1 atm |
 
 ---
 
@@ -76,8 +78,8 @@ How did it last that long? Engineers chilled it before it entered the atmosphere
 The good news: NASA has since run special silicon-carbide computer chips in a chamber that recreates Venus's surface, with no cooling at all, for 60 days. Machines are learning to survive there. Humans can't. So on day 1, you go up.
 
 **[3:10] Chapter 3. Day 1: the clouds**
-[VISUAL: Counter ticks to DAY 1, ALTITUDE 52 km, TEMP about 50°C, PRESSURE about 0.7 atm. The camera rises through haze into sunlight above a sea of cloud.]
-About 50 to 55 kilometers up, Venus becomes the most Earth-like place in the solar system. Air pressure is close to Earth's at sea level. Temperatures run from about 75 degrees down to room temperature, depending on how high you go. Gravity is just under Earth's.
+[VISUAL: Counter ticks to DAY 1, ALTITUDE 50 km, TEMP about 75°C, PRESSURE about 1 atm. The camera rises through haze into sunlight above a sea of cloud.]
+About 50 kilometers up, Venus becomes the most Earth-like place in the solar system. Air pressure there is about the same as at sea level on Earth. NASA's design figure for that height is about 75 degrees, and spacecraft have measured roughly 20 to 37 degrees, room temperature, just a few kilometers higher. Gravity is just under Earth's.
 
 [VISUAL: An animation of a balloon filled with blue "Earth air" rising through a layer of brown "CO₂".]
 And here's the trick: the air you breathe floats there. Venus's atmosphere is mostly carbon dioxide, which is heavier than the nitrogen and oxygen we breathe. So a habitat filled with ordinary breathable air works like a balloon. NASA studied this idea under the name HAVOC.
@@ -101,13 +103,13 @@ Something strange about that: Venus spins backward, and so slowly that one day o
 Now the worst case. On day 15, the acid wins. A seam fails and the balloon starts losing lift. This scenario is speculative, but the physics of the fall is real.
 
 [VISUAL: A long falling shot through layers of cloud: yellow, then brown, then dark orange. ALTITUDE counts down; TEMP and PRESSURE climb.]
-Below the clouds, the haze clears at around 30 kilometers. The temperature climbs past 100 degrees, then 200, then 300. Every kilometer down, the air gets thicker and hotter.
+The clouds end at about 48 kilometers. Below them, a thinner haze continues down to about 30 kilometers. The temperature climbs past 100 degrees, then 200, then 300. Every kilometer down, the air gets thicker and hotter.
 
 [VISUAL: The habitat hitting orange rock. The counter freezes at 0 km / 464°C / 92 atm.]
 At the bottom, it's the same 464 degrees and 92 atmospheres where the 127-minute record was set. Even the best-built habitat now has hours, not days.
 
 **[10:20] Chapter 7. Day 30: the verdict**
-[VISUAL: A rewind effect back up through the clouds to the intact habitat. Counter: DAY 30 / 52 km.]
+[VISUAL: A rewind effect back up through the clouds to the intact habitat. Counter: DAY 30 / 50 km.]
 So, can you survive 30 days on Venus?
 
 [VISUAL: Two columns on screen. SURFACE: a red X with "hours". CLOUDS: a green check with "30 days — with constant repairs".]
@@ -182,7 +184,7 @@ Next: what if Earth spun 10 times faster? Hint: days that last 2.4 hours are the
 | NASA silicon-carbide chips ran 60 days in Venus conditions with no cooling | NASA NTRS 20205004603, **verified** |
 | Mercury's day side peaks at about 430°C | **[Certain]** |
 | 92 bar is equal to about 900 m of seawater | Calculated, about 10 m of seawater per bar |
-| At 50 to 55 km: about 1 to 0.5 atm and about 75 to 27°C | **[Likely]**, from NASA HAVOC figures. Check the HAVOC paper before recording. |
+| About 1 atm at about 50 km; NASA's design figure of about 75°C there; 20 to 37°C measured at 52.5 to 54 km | **Verified.** NASA's HAVOC study lists 75°C and 1.05 atm at 50 km. Magellan and Venus Express data give 20 to 37°C at 52.5 to 54 km, with Earth's sea-level pressure at 49.5 km. |
 | Cloud-top winds about 360 km/h, circling the planet in about 4 days | **[Certain]** |
 | About 7 laps in 30 days | Calculated, 30 ÷ about 4 |
-| Haze clears below about 30 km | **[Likely]**. Check before recording. |
+| Cloud base at about 48 km; thinner haze down to about 30 to 33 km | **Verified, with a correction.** "Clear" below 30 km isn't settled: some probe data suggest fine dust lower down, so the script no longer claims clear air. |
