@@ -189,14 +189,14 @@ Next: what if you spent 30 days on Venus? The best machine humans ever landed th
 > A day-by-day survival timeline using real physics and real orbit simulations.
 >
 > 0:00 The stakes
-> 0:40 Day 1: 2x gravity, and the space station falls
-> 3:00 Day 2: 4x gravity, and you can't stand up
-> 5:00 Day 3: 8x gravity, and oxygen becomes poison
-> 6:50 Day 4: 16x gravity, and the Moon breaks
-> 8:10 Day 5: 32x gravity, and the sky falls
-> 9:20 Day 6: 64x gravity, and Earth melts
-> 10:20 Day 7: 128x gravity
-> 11:20 Verdict
+> 1:01 Day 1: 2x gravity, and the space station falls
+> 3:11 Day 2: 4x gravity, and you can't stand up
+> 4:20 Day 3: 8x gravity, and oxygen becomes poison
+> 6:05 Day 4: 16x gravity, and the Moon breaks
+> 7:22 Day 5: 32x gravity, and the sky falls
+> 8:03 Day 6: 64x gravity, and Earth melts
+> 8:48 Day 7: 128x gravity
+> 9:56 Verdict
 >
 > Sources:
 > - Deguchi et al. (2011), "Microbial growth at hyperaccelerations up to 403,627 × g", PNAS 108:7997–8002. https://pubmed.ncbi.nlm.nih.gov/21518884
