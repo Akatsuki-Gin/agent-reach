@@ -192,14 +192,14 @@ Next: what if you spent 30 days on Venus? The best machine humans ever landed th
 > A day-by-day survival timeline using real physics and real orbit simulations.
 >
 > 0:00 The stakes
-> 1:01 Day 1: 2x gravity, and the space station falls
-> 3:11 Day 2: 4x gravity, and you can't stand up
-> 4:20 Day 3: 8x gravity, and oxygen becomes poison
-> 6:05 Day 4: 16x gravity, and the Moon breaks
-> 7:22 Day 5: 32x gravity, and the sky falls
-> 8:03 Day 6: 64x gravity, and Earth melts
-> 8:48 Day 7: 128x gravity
-> 9:56 Verdict
+> 1:02 Day 1: 2x gravity, and the space station falls
+> 3:13 Day 2: 4x gravity, and you can't stand up
+> 4:46 Day 3: 8x gravity, and oxygen becomes poison
+> 6:30 Day 4: 16x gravity, and the Moon breaks
+> 7:48 Day 5: 32x gravity, and the sky falls
+> 8:30 Day 6: 64x gravity, and Earth melts
+> 9:16 Day 7: 128x gravity
+> 10:23 Verdict
 >
 > Sources:
 > - Deguchi et al. (2011), "Microbial growth at hyperaccelerations up to 403,627 × g", PNAS 108:7997–8002. https://pubmed.ncbi.nlm.nih.gov/21518884
@@ -257,3 +257,4 @@ Next: what if you spent 30 days on Venus? The best machine humans ever landed th
 | 70 kg × 128 ≈ 9 tonnes, more than an adult elephant | Calculated | Adult elephants weigh about 4 to 7 tonnes |
 | Bacteria tolerate it because of their small size | **Verified** | That is the explanation the Deguchi et al. abstract gives |
 | Burj Khalifa summit air thinner than on Everest at 64× gravity | Calculated, assuming the air temperature doesn't change | Scale height of about 131 m gives roughly 0.12 atm at 828 m. Everest's summit is about 0.33 atm. |
+| Heart-to-brain column about 30 cm; at 4–5 g the pressure at the brain falls toward zero (grey-out, then G-LOC); pilots use anti-G straining and G-suits | Standard aviation physiology (FAA / USAF G-tolerance material), **[Likely]**: the exact column height varies by person (about 25 to 35 cm) |

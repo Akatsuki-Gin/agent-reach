@@ -61,6 +61,8 @@ def render_scene(job):
     i, sc, dur, path, first = job
     kind, head, rows, extra = sc["kind"], sc["head"], sc["rows"], sc.get("ex", {})
     n = int(round(dur * FPS))
+    done = path + ".ok"
+    if os.path.exists(done) and open(done).read() == str(n): return path   # reuse finished scene
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", path]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
@@ -77,6 +79,7 @@ def render_scene(job):
         if fade < 1: img = Image.blend(Image.new("RGB", (W, H)), img, max(0, fade))
         p.stdin.write(img.tobytes())
     p.stdin.close(); p.wait()
+    if p.returncode == 0: open(done, "w").write(str(n))
     return path
 
 def wav_dur(p):
@@ -139,15 +142,15 @@ def main():
     base = os.path.join(OUT, name)
     # voice stem (loudness-normalised, true-peak limited) and music/ambience stem
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
-                    "-af", "aresample=48000,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,loudnorm=I=-16:TP=-2.0:LRA=9,alimiter=limit=0.79",
+                    "-af", "aresample=48000,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,loudnorm=I=-16:TP=-3.0:LRA=9,aresample=48000,alimiter=limit=0.7:level=disabled",
                     "-ar", "48000", base + "-voice.wav"], check=True)
     amb = ("sine=f=55:r=48000[s1];sine=f=82.5:r=48000[s2];anoisesrc=c=brown:a=0.5:r=48000[n];"
-           "[s1]volume=0.05,tremolo=f=0.07:d=0.6[a];[s2]volume=0.03,tremolo=f=0.11:d=0.7[b];[n]lowpass=f=220,volume=0.05[c];"
+           "[s1]volume=0.05,tremolo=f=0.1:d=0.6[a];[s2]volume=0.03,tremolo=f=0.13:d=0.7[b];[n]lowpass=f=220,volume=0.05[c];"
            "[a][b][c]amix=inputs=3:normalize=0,afade=t=in:d=3,afade=t=out:st=%.2f:d=4[o]" % (total - 4))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-t", f"{total:.2f}", "-i", "anullsrc=r=48000", "-filter_complex",
                     amb.replace("[s1]", "[s1]", 1), "-map", "[o]", "-t", f"{total:.2f}", base + "-music.wav"], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", vl, "-i", base + "-voice.wav", "-i", base + "-music.wav",
-                    "-filter_complex", "[1:a][2:a]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.84[a]",
+                    "-filter_complex", "[1:a][2:a]amix=inputs=2:normalize=0:duration=longest,alimiter=limit=0.7:level=disabled[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", base + ".mp4"], check=True)
     def ts(x):
         h, r = divmod(x, 3600); m, s = divmod(r, 60); return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int((s % 1) * 1000):03d}"
