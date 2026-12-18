@@ -35,11 +35,11 @@ PRESSURE  92 atm
 | Time | DAY | ALTITUDE | TEMP | PRESSURE |
 |---|---|---|---|---|
 | 0:00 | 0 | 0 km | 464°C | 92 atm |
-| 3:10 | 1 | 50 km | ~75°C | ~1 atm |
-| 5:00 | 3 | 50 km | ~75°C | ~1 atm |
-| 6:40 | 7 | 50 km | ~75°C | ~1 atm |
-| 8:20 | 15 | 50 → 0 km | → 464°C | → 92 atm |
-| 10:20 | 30 | 50 km | ~75°C | ~1 atm |
+| 3:46 | 1 | 50 km | ~75°C | ~1 atm |
+| 5:48 | 3 | 50 km | ~75°C | ~1 atm |
+| 6:50 | 7 | 50 km | ~75°C | ~1 atm |
+| 8:22 | 15 | 50 → 0 km | → 464°C | → 92 atm |
+| 9:44 | 30 | 50 km | ~75°C | ~1 atm |
 
 ---
 
@@ -216,13 +216,13 @@ Next: what if Earth spun 10 times faster? Days that last 2.4 hours are the least
 > Surface or clouds: here's how far real physics lets you get.
 >
 > 0:00 The challenge
-> 0:45 Day 0: the surface (464°C, 92 atm)
-> 1:50 The 127-minute record
-> 3:10 Day 1: the clouds
-> 5:00 Day 3: the acid
-> 6:40 Day 7: the wind
-> 8:20 Day 15: the fall
-> 10:20 Day 30: the verdict
+> 0:51 Day 0: the surface (464°C, 92 atm)
+> 2:29 The 127-minute record
+> 3:46 Day 1: the clouds
+> 5:48 Day 3: the acid
+> 6:50 Day 7: the wind
+> 8:22 Day 15: the fall
+> 9:44 Day 30: the verdict
 >
 > Sources:
 > - NASA Venus Fact Sheet (surface pressure, temperature, gravity, rotation): https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html
@@ -292,5 +292,6 @@ Next: what if Earth spun 10 times faster? Days that last 2.4 hours are the least
 | Maat Mons vent changed between February and October 1991 (Herrick & Hensley, *Science* 2023) | NASA JPL, **verified** |
 | Vega 1 and 2 balloons (1985): about 54 km, about 46 hours each | NASA NTRS 19860018820, **verified** |
 | Venera landers took about an hour to descend | **[Likely]** |
+| Fall-sequence counter values (30 km ≈ 220°C / 10 atm; 20 km ≈ 300°C / 22 atm; 10 km ≈ 360°C / 47 atm) | VIRA reference atmosphere, rounded, **[Likely]** |
 | Orbit speed from Venus close to Earth's | Venus escape 10.4 km/s vs Earth 11.2 km/s, **[Certain]** |
 | DAVINCI, VERITAS (NASA) and EnVision (ESA) planned for the 2030s | **[Likely]** (dates have slipped before) |
