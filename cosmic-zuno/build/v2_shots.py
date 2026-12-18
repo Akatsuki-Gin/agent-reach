@@ -20,6 +20,8 @@ def ptex(key, beta, seed, n=512):
 def grid(hy, down=2):
     k = ("grid", hy, down, E.W)
     if k not in _C:
+        old = [q for q in _C if isinstance(q, tuple) and q[0] == "grid"]
+        if len(old) > 6: del _C[old[0]]
         h = (E.H - hy) // down + 1; w = E.W // down + 1
         yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
         z = 1.0 / ((yy + 0.6) * down / E.H)            # depth: large near horizon
@@ -28,7 +30,7 @@ def grid(hy, down=2):
 
 def ground_plane(c, T, hy, key, beta, seed, stops, speed=0.08, side=0.0, fog=(255, 180, 90), fogk=0.06, scale=0.35, shimmer=0.0):
     """Perspective textured plane below horizon hy (pixels). Writes into canvas."""
-    hy = int(hy); down = 2
+    hy = int(min(max(hy, E.H * 0.02), E.H * 0.97)); down = 2
     gx, z = grid(hy, down); tx = ptex(key, beta, seed); n = tx.shape[0]
     u = (gx * z * scale * n + side * T * n) ; v = (z * scale * n * 0.5 + T * speed * n)
     if shimmer:
@@ -40,7 +42,7 @@ def ground_plane(c, T, hy, key, beta, seed, stops, speed=0.08, side=0.0, fog=(25
     col = col * np.clip(0.55 + 0.45 / np.maximum(z, 1) ** 0.3, 0, 1)[..., None]
     im = Image.fromarray((np.clip(col, 0, 1) * 255).astype(np.uint8)).resize((E.W, (E.H - hy) // down * down + down), Image.BILINEAR)
     a = np.asarray(im).astype(np.float32)[:E.H - hy] / 255
-    c[hy:hy + a.shape[0]] = a
+    c[hy:hy + a.shape[0]] = a[:c.shape[0] - hy]
     return c
 
 SURF = [(0, (55, 32, 18)), (0.45, (120, 70, 35)), (0.7, (170, 105, 55)), (1, (215, 150, 85))]
@@ -127,7 +129,7 @@ def s_globe(t, dur, ex):
 
 def s_rehook(t, dur, ex):
     tilt = ease((t - 0.45) / 0.55)
-    c = cloud_deck(t, dur, hy=lerp(0.6, -0.2, tilt), dim=lerp(1, 0.55, tilt))
+    c = cloud_deck(t, dur, hy=lerp(0.6, 0.03, tilt), dim=lerp(1, 0.55, tilt))
     if tilt > 0: c = c * (1 - tilt * 0.5) + np.array([0.35, 0.12, 0.03], np.float32) * tilt
     im, d = layer(True); habitat(d, E.W * 0.5, E.H * (0.32 - 0.6 * tilt), 0.9); c = over_layer(c, im)
     return c, None
