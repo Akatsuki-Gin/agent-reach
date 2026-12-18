@@ -86,6 +86,9 @@ And the Moon? On day 1, it barely moves. Remember that.
 [VISUAL: Counter ticks to DAY 2. A first-person view greys out at the edges, then goes to black.]
 At 4 times normal gravity, your heart can't lift blood all the way to your head. Fighter pilots know what comes next: your vision greys out, then you pass out. That happens at around 4 to 5 times normal gravity, even for healthy people.
 
+[VISUAL: A glowing column of blood between heart and brain, with a pressure bar draining as the gravity number climbs.]
+Here's why. Your heart pushes blood about 30 centimeters up to your brain. At 4 times gravity, that column of blood weighs four times as much, and the pressure left at the top drains away toward zero. No pressure, no oxygen to the brain. Fighter pilots fight this with special breathing and squeeze suits, and even they can only hold the highest forces for seconds at a time.
+
 [VISUAL: An aerial shot of a city where everyone is lying flat: streets, offices, a hospital ward.]
 So on day 2, standing up means fainting. All 8 billion people lie flat on the floor.
 
